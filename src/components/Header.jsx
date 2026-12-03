@@ -38,6 +38,9 @@ const navPortfolioHiddenSlugs = new Set([
   'benedictine-university',
   'university-of-nicosia',
   'icn-business-school',
+  'eit-innoenergy',
+  'st-georges-university',
+  'epitech',
 ]);
 
 const offeringIconMap = {
