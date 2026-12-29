@@ -148,28 +148,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://theglobalavenues.com/portfolio/benedictine-university</loc>
-    <image:image>
-      <image:loc>https://theglobalavenues.com/universities/benedictine-university-hero.webp</image:loc>
-      <image:caption>Benedictine University</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://theglobalavenues.com/universities/benedictine-university-logo.png</image:loc>
-      <image:caption>Benedictine University logo</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://theglobalavenues.com/portfolio/elmhurst-university</loc>
-    <image:image>
-      <image:loc>https://theglobalavenues.com/universities/elmhurst-university-hero.jpg</image:loc>
-      <image:caption>Elmhurst University</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://theglobalavenues.com/universities/elmhurst-university-logo.png</image:loc>
-      <image:caption>Elmhurst University logo</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://theglobalavenues.com/portfolio/eit-innoenergy</loc>
     <image:image>
       <image:loc>https://theglobalavenues.com/universities/eit-innoenergy/eit-innoenergy-hero.jpg</image:loc>
@@ -244,17 +222,6 @@
     <image:image>
       <image:loc>https://theglobalavenues.com/universities/international-american-university-logo.png</image:loc>
       <image:caption>International American University logo</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://theglobalavenues.com/portfolio/university-of-nicosia</loc>
-    <image:image>
-      <image:loc>https://theglobalavenues.com/universities/university-of-nicosia-hero.jpg</image:loc>
-      <image:caption>University of Nicosia</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://theglobalavenues.com/universities/university-of-nicosia-logo.png</image:loc>
-      <image:caption>University of Nicosia logo</image:caption>
     </image:image>
   </url>
   <url>
@@ -535,14 +502,6 @@
     <image:image>
       <image:loc>https://theglobalavenues.com/gallery/collections/campus-highlights/campus-showcase/iau-los-angeles-campus-building-thumb.jpg</image:loc>
       <image:caption>International American University Campus Building</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://theglobalavenues.com/gallery/collections/campus-highlights/campus-showcase/unic-main-campus-aerial.jpg</image:loc>
-      <image:caption>University of Nicosia Main Campus</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://theglobalavenues.com/gallery/collections/campus-highlights/campus-showcase/unic-main-campus-aerial-thumb.jpg</image:loc>
-      <image:caption>University of Nicosia Main Campus</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://theglobalavenues.com/gallery/collections/campus-highlights/campus-showcase/hok-kufstein-campus-street-view.jpg</image:loc>

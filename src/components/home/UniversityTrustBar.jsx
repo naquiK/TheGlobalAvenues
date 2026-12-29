@@ -2,8 +2,6 @@ import useScrollAnimation from '../../hooks/useScrollAnimation';
 
 const trustItems = [
   { id: 1, label: 'ICN Business School', href: 'https://www.icn-artem.com/en/' },
-  { id: 2, label: 'Benedictine University', href: 'https://ben.edu/' },
-  { id: 3, label: 'Elmhurst University', href: 'https://www.elmhurst.edu/' },
   { id: 4, label: 'Mesoyios College', href: 'https://www.mesoyios.ac.cy/' },
   { id: 5, label: 'CEFAM International School', href: 'https://www.cefam.fr/en/' },
   { id: 6, label: 'KES College Nicosia', href: 'https://www.kescollege.ac.cy/en/' },

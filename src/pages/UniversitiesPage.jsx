@@ -106,7 +106,7 @@ export default function UniversitiesPage() {
         title="Partner Universities — Browse Global Institutions | The Global Avenues"
         description="Browse partner universities and institutions across Europe, USA, Cyprus, and beyond. Compare programs, explore campus profiles, and discover study abroad opportunities with The Global Avenues."
         path="/universities"
-        image="/universities/benedictine-university-hero.jpg"
+        image="/universities/hok-kufstein-tirol-hero.webp"
         keywords={[
           'partner universities',
           'study abroad institutions',

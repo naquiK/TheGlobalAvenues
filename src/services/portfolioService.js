@@ -13,6 +13,17 @@ const cmsPortfolioCache = {
 };
 
 const portfolioCountryOrder = ['Austria', 'Estonia', 'France', 'Cyprus', 'USA'];
+const removedPortfolioSlugs = new Set([
+  'university-of-nicosia',
+  'benedictine-university',
+  'elmhurst-university',
+]);
+const removedPortfolioTitles = new Set([
+  'university of nicosia',
+  'benedictine university',
+  'elmhurst university',
+]);
+const removedPortfolioIds = new Set(['10', '13', '14']);
 const canonicalKufsteinPortfolio = portfolioData.find((item) => item.slug === 'hok-kufstein-tirol');
 
 const numericOrDefault = (value, fallback = 0) => {
@@ -161,7 +172,13 @@ const fetchCmsPortfolios = async () => {
     const data = await getPortfolioList({ timeoutMs: 2500 });
     const mapped = (Array.isArray(data) ? data : [])
       .map(mapCmsPortfolio)
-      .filter((item) => item.slug && item.title);
+      .filter(
+        (item) =>
+          item.slug &&
+          item.title &&
+          !removedPortfolioSlugs.has(getNormalizedText(item.slug)) &&
+          !removedPortfolioTitles.has(getNormalizedText(item.title))
+      );
 
     cmsPortfolioCache.loaded = true;
     cmsPortfolioCache.data = uniquePortfoliosBySlug(mapped);
@@ -238,6 +255,11 @@ export const getPortfolios = async (filters = {}, page = 1, pageSize = 12) => {
 };
 
 export const getPortfolioById = async (id) => {
+  const normalizedId = getNormalizedText(id);
+  if (removedPortfolioSlugs.has(normalizedId) || removedPortfolioIds.has(normalizedId)) {
+    throw new Error('Portfolio not found');
+  }
+
   const unified = await getUnifiedPortfolios();
   const numericId = Number.parseInt(id, 10);
 
