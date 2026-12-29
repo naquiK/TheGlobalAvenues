@@ -235,11 +235,6 @@ const galleryCollections = [
         caption: 'International American University Campus Building',
       },
       {
-        src: '/gallery/collections/campus-highlights/campus-showcase/unic-main-campus-aerial.jpg',
-        thumbnail: '/gallery/collections/campus-highlights/campus-showcase/unic-main-campus-aerial-thumb.jpg',
-        caption: 'University of Nicosia Main Campus',
-      },
-      {
         src: '/gallery/collections/campus-highlights/campus-showcase/hok-kufstein-campus-street-view.jpg',
         thumbnail:
           '/gallery/collections/campus-highlights/campus-showcase/hok-kufstein-campus-street-view-thumb.jpg',

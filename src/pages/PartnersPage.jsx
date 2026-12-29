@@ -34,7 +34,7 @@ export default function PartnersPage() {
         title="Partnership Ecosystem — Universities, Agents & Counselor Networks"
         description="Explore The Global Avenues partner ecosystem: 215+ universities, industry leaders, counselor networks, and education agents across India and global markets."
         path="/partners"
-        image="/universities/university-of-nicosia-hero.jpg"
+        image="/videos/hero-poster.jpg"
         keywords={[
           'education partners',
           'university partnerships India',

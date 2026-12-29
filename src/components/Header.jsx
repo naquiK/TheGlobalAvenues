@@ -31,12 +31,8 @@ const portfolioIconMap = {
 
 const portfolioCountryOrder = ['Austria', 'France', 'Estonia', 'Cyprus', 'USA', 'Europe'];
 
-// Hidden from the navbar "Our Portfolio" dropdown only — these universities
-// remain fully visible on /portfolio, /universities, and their own detail pages.
+// Hidden from the navbar "Our Portfolio" dropdown only.
 const navPortfolioHiddenSlugs = new Set([
-  'elmhurst-university',
-  'benedictine-university',
-  'university-of-nicosia',
   'icn-business-school',
   'eit-innoenergy',
   'st-georges-university',
